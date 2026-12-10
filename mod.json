@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "package_id": "com.gamehub.l4d2.glamarye_shaders",
+  "kind": "mod",
+  "version": "1.0.0",
+  "name": "Glamarye Fast Effects (L4D2)",
+  "description": "Clean D3D9 PS 3.0 port of Glamarye Fast Effects (by rj200): Fast FXAA, intelligent anti-alias-aware sharpening, subtle Fake HDR adaptive contrast, and color vibrancy for Left 4 Dead 2.",
+  "authors": ["Robert Jessop (rj200)", "GameHub"],
+  "game": {
+    "id": "steam:550"
+  },
+  "environment": {
+    "game_os": ["windows"],
+    "arches": ["x86", "x64"]
+  },
+  "sdk_api_version": 1,
+  "requires_interfaces": {
+    "gamehub.shader": "^1.0.0"
+  },
+  "options": {
+    "fxaa_enabled": {
+      "type": "bool",
+      "label": "Fast FXAA Anti-Aliasing",
+      "default": true
+    },
+    "sharpness": {
+      "type": "select",
+      "label": "Intelligent Sharpening",
+      "default": "0.75",
+      "choices": [
+        { "value": "0.0", "label": "Off (0.0)" },
+        { "value": "0.4", "label": "Subtle (0.4)" },
+        { "value": "0.75", "label": "Balanced (0.75)" },
+        { "value": "1.15", "label": "Crisp (1.15)" }
+      ]
+    },
+    "hdr_strength": {
+      "type": "select",
+      "label": "Fake HDR / Adaptive Contrast",
+      "default": "0.25",
+      "choices": [
+        { "value": "0.0", "label": "Off (0.0)" },
+        { "value": "0.15", "label": "Subtle (0.15)" },
+        { "value": "0.25", "label": "Balanced (0.25)" },
+        { "value": "0.45", "label": "Strong (0.45)" }
+      ]
+    },
+    "vibrancy": {
+      "type": "select",
+      "label": "Color Vibrancy",
+      "default": "0.15",
+      "choices": [
+        { "value": "0.0", "label": "Neutral (0.0)" },
+        { "value": "0.15", "label": "Balanced (+0.15)" },
+        { "value": "0.30", "label": "Vivid (+0.30)" }
+      ]
+    }
+  },
+  "scripts": {
+    "entry": "scripts/main.js"
+  }
+}
