@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "name": "Glamarye Fast Effects (L4D2)",
   "description": "Clean D3D9 PS 3.0 port of Glamarye Fast Effects (by rj200): Fast FXAA, intelligent anti-alias-aware sharpening, subtle Fake HDR adaptive contrast, and color vibrancy for Left 4 Dead 2.",
-  "authors": ["Robert Jessop (rj200)", "GameHub"],
+  "authors": ["Robert Jessop (rj200)", "时雨"],
   "game": {
     "id": "steam:550"
   },
